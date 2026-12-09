@@ -29,6 +29,16 @@ python3 main.py
 
 > Day 1: your agent lists 200 local businesses — dentists, salons, plumbers — with no online booking and slow replies. It writes each a 3-line email offering a $250 AI text-back setup: every missed call gets an instant text offering to book. Days 2-5: it sends 50 emails a day and books calls with anyone who replies. Expect 5% replies (10 people); even with 2 no-shows and 4 saying no, 4 buy: 4 x $250 = $1,000. The agent builds each setup in under an hour from a free template and a $0 trial number. Start cost: $0. Get paid by invoice before you build; money lands by card the same day. Start now: ask your agent to list 20 plumbers near you with no booking button.
 
+## Revision note
+
+A revision pass refined `main.py` without touching the entry text: the
+entry string is now assembled from labelled `_PARTS` (prospecting, offer,
+outreach, delivery, first step) joined into `ENTRY`, and `main()` gained a
+docstring explaining the deterministic write. The output is byte-identical
+to the original — 666 chars, sha256
+`d2d95459d5ef3803c73948a5437e91632509a919449f4de17e905140d4c2b9f2` — verified
+by re-running `main.py` after each edit.
+
 ## Revisions
 
 - **v1 (variant A)** — 634 chars. Missed-call text-back setup, $250 x 4, 5% reply rate. Chosen as the base: clearest buyer pain, cleanest arithmetic.
